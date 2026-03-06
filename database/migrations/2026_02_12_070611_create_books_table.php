@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('books', function (Blueprint $table) {
             $table->id();
-            $table->string('judul');
+            $table->string('title');
             $table->string('sinopsis');
             $table->string('tahun_terbit');
             $table->string('image')->nullable();
